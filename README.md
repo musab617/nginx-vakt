@@ -13,4 +13,7 @@ Er en tjeneste nede, prøver skriptet å starte den og skriver det i en logg.
 - Funksjoner, variabler og if i Bash
 - Tjenester med systemctl
 - Logging og automatisk kjøring med cron
+## Kjør automatisk
 
+Skriptet kan kjøres hvert minutt med cron, som root.
+Da blir en tjeneste som stopper, startet igjen innen omtrent ett minutt.
